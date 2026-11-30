@@ -1,0 +1,7 @@
+node_modules
+dist
+.unco-office
+*.log
+.DS_Store
+pw.txt
+__pycache__/
